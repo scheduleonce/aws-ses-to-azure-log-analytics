@@ -16,12 +16,17 @@ SES is capable of sending reports about email delivery (deliveries, bounces, rej
 
 ## Deploying the function
 
-Lambda requires you to include any npm dependencies your function needs with the bundle. Prepare the zip bundle:
+This service requires Node.js v26.14.0.
+
+Install the pinned package manager with npm, then install the production dependencies:
 
 ```sh
-$ npm install --production
+$ npm install --global pnpm@12.17.0
+$ pnpm install --prod --frozen-lockfile
 $ zip -r lambda-bundle.zip *
 ```
+
+The pnpm hoisted linker keeps the dependencies in a Lambda-compatible `node_modules` layout.
 
 Then upload the bundle directly to Lambda through the upload button
 

@@ -1,6 +1,7 @@
 {
   "name": "aws-ses-to-azure-log-analytics",
   "version": "1.0.0",
+  "packageManager": "pnpm@12.17.0",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -9,6 +10,9 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ScheduleOnce/aws-ses-to-azure-log-analytics.git"
+  },
+  "engines": {
+    "node": "26.13.1"
   },
   "author": "",
   "license": "ISC",
